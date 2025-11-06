@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BudgetBuddy – Personal Expense Tracker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <div class="flex min-h-screen">
+    
+   
+    <aside class="w-64 bg-gray-900 text-white flex flex-col p-6 shadow-xl">
+      <div class="mb-10">
+        <h1 class="text-2xl font-bold text-yellow-400 flex items-center gap-2">
+          <span class="text-3xl">💰</span>
+          <span>BudgetBuddy</span>
+        </h1>
+        <p class="text-xs text-gray-400 mt-1">Track your finances</p>
+      </div>
+      
+      <nav aria-label="Main navigation">
+        <ul class="space-y-2">
+          <li>
+            <a href="#dashboard" class="flex items-center gap-3 px-4 py-3 rounded-lg bg-green-600 text-white font-semibold transition-colors">
+              <span class="text-xl">🏠</span>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="#categories" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-800 transition-colors">
+              <span class="text-xl">📂</span>
+              <span>Categories</span>
+            </a>
+          </li>
+          <li>
+            <a href="#reports" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-800 transition-colors">
+              <span class="text-xl">📊</span>
+              <span>Reports</span>
+            </a>
+          </li>
+          <li>
+            <a href="#settings" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-800 transition-colors">
+              <span class="text-xl">⚙️</span>
+              <span>Settings</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      
+      <div class="mt-auto pt-6 border-t border-gray-700">
+        <p class="text-xs text-gray-400">© 2025 BudgetBuddy</p>
+      </div>
+    </aside>
+
+   
+    <!-- <main class="flex-1 p-4 sm:p-6 md:p-8 space-y-6 overflow-y-auto"> -->
+    <main class="flex-1 p-4 sm:p-6 md:p-8 space-y-6 md:space-y-8 overflow-y-auto max-h-screen">
+      
+     
+      <header class="bg-white p-6 rounded-2xl shadow-md flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+        <section>
+          <h2 class="text-sm text-gray-500 uppercase tracking-wide mb-1">Total Balance</h2>
+          <p class="text-4xl font-bold text-green-600">$5,750.00</p>
+          <p class="text-xs text-gray-400 mt-1">Updated just now</p>
+        </section>
+        <section class="flex items-center gap-3 bg-gray-50 px-4 py-2 rounded-full">
+          <img src="./NccImage.jpg" alt="Profile" class="w-10 h-10 rounded-full border-2 border-green-500" />
+          <div>
+            <p class="font-semibold text-gray-800">Naveen</p>
+          
+          </div>
+        </section>
+      </header>
+
+   
+      <section aria-labelledby="overview-title">
+        <h2 id="overview-title" class="text-xl font-bold mb-4 text-gray-800">Financial Overview</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          
+          <article class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-green-500 hover:shadow-lg transition-shadow">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-gray-600 text-sm font-medium">Total Income</h3>
+              <span class="text-2xl">💵</span>
+            </div>
+            <p class="text-3xl font-bold text-green-600">$8,000</p>
+            <p class="text-xs text-gray-400 mt-1">+12% from last month</p>
+          </article>
+
+          <article class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-red-500 hover:shadow-lg transition-shadow">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-gray-600 text-sm font-medium">Total Spent</h3>
+              <span class="text-2xl">💸</span>
+            </div>
+            <p class="text-3xl font-bold text-red-600">$2,250</p>
+            <p class="text-xs text-gray-400 mt-1">28% of income</p>
+          </article>
+
+          <article class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-yellow-400 hover:shadow-lg transition-shadow">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-gray-600 text-sm font-medium">Savings Rate</h3>
+              <span class="text-2xl">💰</span>
+            </div>
+            <p class="text-3xl font-bold text-yellow-500">72%</p>
+            <p class="text-xs text-gray-400 mt-1">Excellent progress!</p>
+          </article>
+
+          <article class="bg-white p-6 rounded-2xl shadow-md border-l-4 border-blue-500 hover:shadow-lg transition-shadow">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-gray-600 text-sm font-medium">Top Spending</h3>
+              <span class="text-2xl">🏆</span>
+            </div>
+            <p class="text-2xl font-bold text-blue-600">Food & Dining</p>
+            <p class="text-xs text-gray-400 mt-1">$1,462.50 spent</p>
+          </article>
+          
+        </div>
+      </section>
+
+      <section aria-labelledby="spending-breakdown" class="bg-white p-6 rounded-2xl shadow-md">
+        <div class="flex justify-between items-center mb-6">
+          <h2 id="spending-breakdown" class="text-xl font-bold text-gray-800">Spending Breakdown</h2>
+          <span class="text-sm text-gray-500">This Month</span>
+        </div>
+        
+        <div class="space-y-5">
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex items-center gap-2">
+                <span class="text-xl">🍔</span>
+                <span class="font-medium text-gray-700">Food & Dining</span>
+              </div>
+              <div class="text-right">
+                <span class="text-red-600 font-bold">65%</span>
+                <span class="text-xs text-gray-500 ml-2">$1,462.50</span>
+              </div>
+            </div>
+            <div class="w-full bg-gray-200 h-4 rounded-full overflow-hidden">
+              <div class="bg-gradient-to-r from-red-500 to-red-600 h-4 rounded-full shadow-sm" style="width: 65%;"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex items-center gap-2">
+                <span class="text-xl">💡</span>
+                <span class="font-medium text-gray-700">Bills & Utilities</span>
+              </div>
+              <div class="text-right">
+                <span class="text-green-600 font-bold">55%</span>
+                <span class="text-xs text-gray-500 ml-2">$1,237.50</span>
+              </div>
+            </div>
+            <div class="w-full bg-gray-200 h-4 rounded-full overflow-hidden">
+              <div class="bg-gradient-to-r from-green-500 to-green-600 h-4 rounded-full shadow-sm" style="width: 55%;"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex items-center gap-2">
+                <span class="text-xl">🚌</span>
+                <span class="font-medium text-gray-700">Transport</span>
+              </div>
+              <div class="text-right">
+                <span class="text-yellow-600 font-bold">40%</span>
+                <span class="text-xs text-gray-500 ml-2">$900.00</span>
+              </div>
+            </div>
+            <div class="w-full bg-gray-200 h-4 rounded-full overflow-hidden">
+              <div class="bg-gradient-to-r from-yellow-400 to-yellow-500 h-4 rounded-full shadow-sm" style="width: 40%;"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex items-center gap-2">
+                <span class="text-xl">🎬</span>
+                <span class="font-medium text-gray-700">Entertainment</span>
+              </div>
+              <div class="text-right">
+                <span class="text-purple-600 font-bold">25%</span>
+                <span class="text-xs text-gray-500 ml-2">$562.50</span>
+              </div>
+            </div>
+            <div class="w-full bg-gray-200 h-4 rounded-full overflow-hidden">
+              <div class="bg-gradient-to-r from-purple-500 to-purple-600 h-4 rounded-full shadow-sm" style="width: 25%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+     
+      <section aria-labelledby="transactions" class="bg-white p-6 rounded-2xl shadow-md">
+        <div class="flex justify-between items-center mb-6">
+          <h2 id="transactions" class="text-xl font-bold text-gray-800">Recent Transactions</h2>
+          <button class="text-sm text-green-600 hover:text-green-700 font-semibold">View All →</button>
+        </div>
+        
+        <div class="overflow-x-auto">
+          <table class="min-w-full text-left text-sm">
+            <thead class="bg-gray-50 text-gray-700 uppercase text-xs tracking-wider">
+              <tr>
+                <th scope="col" class="px-6 py-4 font-semibold">Date</th>
+                <th scope="col" class="px-6 py-4 font-semibold">Category</th>
+                <th scope="col" class="px-6 py-4 font-semibold text-right">Amount</th>
+                <th scope="col" class="px-6 py-4 font-semibold text-center">Type</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+              <tr class="hover:bg-gray-50 transition-colors">
+                <td class="px-6 py-4 text-gray-600">Nov 5, 2025</td>
+                <td class="px-6 py-4">
+                  <div class="flex items-center gap-2">
+                    <span class="text-lg">🍔</span>
+                    <span class="font-medium">Food & Dining</span>
+                  </div>
+                </td>
+                <td class="px-6 py-4 text-right font-semibold text-gray-800">$45.00</td>
+                <td class="px-6 py-4 text-center">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-red-100 text-red-700">
+                    Expense
+                  </span>
+                </td>
+              </tr>
+              <tr class="hover:bg-gray-50 transition-colors">
+                <td class="px-6 py-4 text-gray-600">Nov 4, 2025</td>
+                <td class="px-6 py-4">
+                  <div class="flex items-center gap-2">
+                    <span class="text-lg">💰</span>
+                    <span class="font-medium">Salary</span>
+                  </div>
+                </td>
+                <td class="px-6 py-4 text-right font-semibold text-gray-800">$3,000.00</td>
+                <td class="px-6 py-4 text-center">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-green-100 text-green-700">
+                    Income
+                  </span>
+                </td>
+              </tr>
+              <tr class="hover:bg-gray-50 transition-colors">
+                <td class="px-6 py-4 text-gray-600">Nov 3, 2025</td>
+                <td class="px-6 py-4">
+                  <div class="flex items-center gap-2">
+                    <span class="text-lg">🚌</span>
+                    <span class="font-medium">Transport</span>
+                  </div>
+                </td>
+                <td class="px-6 py-4 text-right font-semibold text-gray-800">$30.00</td>
+                <td class="px-6 py-4 text-center">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-red-100 text-red-700">
+                    Expense
+                  </span>
+                </td>
+              </tr>
+              <tr class="hover:bg-gray-50 transition-colors">
+                <td class="px-6 py-4 text-gray-600">Nov 2, 2025</td>
+                <td class="px-6 py-4">
+                  <div class="flex items-center gap-2">
+                    <span class="text-lg">🎬</span>
+                    <span class="font-medium">Entertainment</span>
+                  </div>
+                </td>
+                <td class="px-6 py-4 text-right font-semibold text-gray-800">$85.00</td>
+                <td class="px-6 py-4 text-center">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-red-100 text-red-700">
+                    Expense
+                  </span>
+                </td>
+              </tr>
+              <tr class="hover:bg-gray-50 transition-colors">
+                <td class="px-6 py-4 text-gray-600">Nov 1, 2025</td>
+                <td class="px-6 py-4">
+                  <div class="flex items-center gap-2">
+                    <span class="text-lg">💡</span>
+                    <span class="font-medium">Electric Bill</span>
+                  </div>
+                </td>
+                <td class="px-6 py-4 text-right font-semibold text-gray-800">$70.00</td>
+                <td class="px-6 py-4 text-center">
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-red-100 text-red-700">
+                    Expense
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
